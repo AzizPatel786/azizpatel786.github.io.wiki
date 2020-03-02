@@ -1,0 +1,1 @@
+![](https://www.google.co.nz/url?sa=i&url=https%3A%2F%2Ftwenty20wiki.com%2Fmumbai-indians%2F&psig=AOvVaw1obv46aJEb-Um7Yph6Ag21&ust=1583269458244000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDhitPY_OcCFQAAAAAdAAAAABAD)
