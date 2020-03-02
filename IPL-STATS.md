@@ -1,1 +1,1 @@
-![](\\avcol.school.nz\Personal\Students\ac98844\Desktop)Welcome to the AzizPatel786.github.io wiki!
+![](https://www.bing.com/th?id=OIP.3qi1k-FSrzrxxGDRGHpstQHaE8&pid=Api&rs=1)Welcome to the AzizPatel786.github.io wiki!
